@@ -1,0 +1,23 @@
+schema: spec-driven
+
+context: |
+  AFFiNE fork for research/project knowledge management.
+  Upstream: toeverything/AFFiNE. Fork: Seekerzero/AFFiNE.
+  Stack observed at baseline: TypeScript monorepo, React frontend, BlockSuite editor,
+  NestJS/GraphQL/WebSocket/Prisma backend, Postgres/Redis/pgvector self-host stack.
+  Product hierarchy: AFFiNE workspace remains the largest account/sync/collaboration unit;
+  each workspace can contain multiple Projects. A Project aggregates existing docs,
+  folders/lists, Zotero/arXiv resources, attachments, and milestones by link/reference.
+  One document can belong to multiple Projects. Project permissions inherit workspace/doc
+  permissions in the first implementation phase.
+  Development approach: OpenSpec first; validate proposals/specs/tasks before business code.
+
+rules:
+  proposal:
+    - Include non-goals for scope control.
+    - Call out affected AFFiNE paths when known.
+  specs:
+    - Use SHALL/MUST and include at least one scenario per requirement.
+    - Avoid duplicating documents; project membership is represented by links/references.
+  tasks:
+    - Each task must be a checkable, verifiable implementation or validation step.
